@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: ai-rag-chatbot
+  title: "ai-rag-chatbot"
+  description: A RAG-powered chatbot that answers questions from uploaded documents
+  tags: [ai, python, rag, llamacpp, vllm, vector-db, streamlit]
+  annotations:
+    github.com/project-slug: testdemorepo/ai-rag-chatbot
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/kubernetes-id: ai-rag-chatbot
+    backstage.io/kubernetes-namespace: development
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/team-transformation
+  system: system:default/unisys
